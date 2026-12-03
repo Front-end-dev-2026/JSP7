@@ -1,6 +1,11 @@
+const words = [];
+let score = 0;
+
 function addWordtoDom() {
 
 }
 
-const words = [];
+function updateScore() {
+    return score + 1;
+}
 
