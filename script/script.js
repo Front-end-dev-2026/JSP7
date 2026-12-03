@@ -1,0 +1,6 @@
+function addWordtoDom() {
+
+}
+
+const words = [];
+
